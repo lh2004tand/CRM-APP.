@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="NavIndicatorStyle">
+        <item name="android:color">#E0E7FF</item> <!-- Màu nền khi chọn -->
+        <item name="android:alpha">1.0</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Material3.Corner.Full</item>
+    </style>
+    <style name="Widget.SO.TextInputLayout.Outlined" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundMode">outline</item>
+        <item name="boxBackgroundColor">@color/card_bg</item>
+
+        <!-- Viền -->
+        <item name="boxStrokeColor">@color/til_stroke_selector</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+
+        <!-- Bo góc -->
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+
+        <!-- Hint & icon -->
+        <item name="hintTextColor">@color/til_hint_selector</item>
+        <item name="startIconTint">@color/text_secondary</item>
+        <item name="endIconTint">@color/text_secondary</item>
+    </style>
+
+    <style name="Widget.SO.TextInputLayout.Outlined.Dropdown"
+        parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxBackgroundMode">outline</item>
+        <item name="boxBackgroundColor">@color/card_bg</item>
+        <item name="boxStrokeColor">@color/til_stroke_selector</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="hintTextColor">@color/til_hint_selector</item>
+        <item name="startIconTint">@color/text_secondary</item>
+        <item name="endIconTint">@color/text_secondary</item>
+    </style>
+    <!-- Nhãn bên trái của mỗi hàng -->
+    <style name="SoInfoLabel">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textColor">@color/so_text_secondary</item>
+    </style>
+
+    <!-- Giá trị bên phải -->
+    <style name="SoInfoValue">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Link màu xanh -->
+    <style name="SoInfoLink" parent="SoInfoValue">
+        <item name="android:textColor">@color/so_link</item>
+    </style>
+
+    <!-- Divider mảnh giữa các hàng -->
+    <style name="SoDivider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/so_stroke</item>
+    </style>
+
+    <!-- Style mặc định cho tất cả MaterialCardView -->
+    <style name="Widget.App.Card" parent="Widget.MaterialComponents.CardView">
+
+    <item name="cardBackgroundColor">@color/white</item>
+        <item name="strokeColor">@color/so_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardUseCompatPadding">true</item>
+    </style>
+
+
+
+
+</resources>

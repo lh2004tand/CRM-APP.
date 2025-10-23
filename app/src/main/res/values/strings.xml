@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">App</string>
+    <string name="untitled" />
+    <string name="hint_tieude">Tiêu đề <font color="#FF0000">*</font></string>
+    <string name="hint_cong_ty">Công ty <font color="#FF0000">*</font></string>
+    <string name="hint_ngay_dat_hang">Ngày đặt hàng <font color="#FF0000">*</font></string>
+    <string name="add">Thêm</string>
+    <string name="back">Quay lại</string>
+    <string name="create_order">Tạo đơn hàng</string>
+    <string name="choose_product">Chọn sản phẩm</string>
+    <string name="search_products">Tìm kiếm sản phẩm</string>
+
+</resources>

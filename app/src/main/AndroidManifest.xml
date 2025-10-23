@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.App">
+        <!-- LAUNCHER -->
+        <activity
+            android:name=".feature.salesorder.ui.list.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Các màn khác của bạn -->
+        <activity
+            android:name=".feature.salesorder.ui.detail.OrderDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TinhTrangDonHangActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TinhTrangThanhToanActivity"
+            android:exported="false" /> <!-- Tạo đơn hàng -->
+        <activity
+            android:name=".feature.salesorder.ui.create.SOCreate1Activity"
+            android:exported="false"
+            android:parentActivityName=".feature.salesorder.ui.list.MainActivity" /> <!-- Chọn sản phẩm -->
+        <activity
+            android:name=".feature.salesorder.ui.productpick.ProductPickActivity"
+            android:exported="false"
+            android:parentActivityName=".feature.salesorder.ui.create.SOCreate1Activity" />
+    </application>
+
+</manifest>
